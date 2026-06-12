@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail">
   </a>
 </p>
-
+</div>
 
 
 ## 🚀 About Me 
